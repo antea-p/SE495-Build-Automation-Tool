@@ -33,5 +33,5 @@ Note: company behind CHITUBOX sometimes permanently disables downloading of old 
 
 
 ## Contributing
-This project is not really intended for further contribution. You can clone the project and integrate it with API that provides access to builds and the respective files. Note that 
+This project is not really intended for further contribution. You can clone the project and integrate it with API that provides access to builds and the respective files. 
 
